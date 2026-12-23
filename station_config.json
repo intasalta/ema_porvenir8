@@ -1,0 +1,19 @@
+{
+  "folder": "porvenir_8",
+  "authorize": "13TK28",
+  "device_id": "bWVmSUw4TXRLMnF3eGZqSkpCNWtrQT09",
+  "share_id": "229462",
+  "name": "Porvenir 8",
+  "short_name": "Porvenir 8",
+  "organization": "Olmedo Agropecuaria S.A.",
+  "city": "Anta",
+  "province": "Salta",
+  "location_label": "Anta, Salta",
+  "latitude": -24.969489,
+  "longitude": -64.345236,
+  "elevation_m": 529,
+  "model": "Ecowitt (Estación Automática)",
+  "gateway_type": "Ecowitt Share",
+  "ecowitt_url": "https://www.ecowitt.net/home/share?authorize=13TK28&device_id=bWVmSUw4TXRLMnF3eGZqSkpCNWtrQT09",
+  "notes": ""
+}
