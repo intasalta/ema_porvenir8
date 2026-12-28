@@ -8140,5 +8140,28 @@
     "grados_calor": 0.0,
     "grados_frio": 3.0,
     "registros": 71
+  },
+  {
+    "fecha": "2026-12-28",
+    "temp_media": 25.5,
+    "temp_max": 25.5,
+    "hora_max": "08:50",
+    "temp_min": 25.5,
+    "hora_min": "08:50",
+    "hum_media": 57.0,
+    "hum_max": 57.0,
+    "hum_min": 57.0,
+    "presion_med": 954.9,
+    "lluvia_mm": 0.0,
+    "lluvia_max_intensidad": 0.0,
+    "rad_solar_max": 198.0,
+    "et_mm": 0.01,
+    "viento_med": 1.1,
+    "rafaga_max": 3.6,
+    "hora_rafaga": "08:50",
+    "dir_dom": "S",
+    "grados_calor": 0.0,
+    "grados_frio": 0.0,
+    "registros": 1
   }
 ]
