@@ -8155,13 +8155,13 @@
     "lluvia_mm": 0.0,
     "lluvia_max_intensidad": 0.0,
     "rad_solar_max": 588.0,
-    "et_mm": 0.23,
-    "viento_med": 1.0,
-    "rafaga_max": 7.2,
-    "hora_rafaga": "09:25",
-    "dir_dom": "SSE",
+    "et_mm": 0.29,
+    "viento_med": 1.4,
+    "rafaga_max": 9.4,
+    "hora_rafaga": "10:00",
+    "dir_dom": "SE",
     "grados_calor": 0.0,
     "grados_frio": 0.4,
-    "registros": 13
+    "registros": 16
   }
 ]
