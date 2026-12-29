@@ -8169,12 +8169,12 @@
     "temp_media": 22.2,
     "temp_max": 23.0,
     "hora_max": "00:00",
-    "temp_min": 21.6,
-    "hora_min": "02:35",
-    "hum_media": 79.1,
+    "temp_min": 21.5,
+    "hora_min": "03:25",
+    "hum_media": 79.2,
     "hum_max": 82.0,
     "hum_min": 75.0,
-    "presion_med": 949.7,
+    "presion_med": 949.6,
     "lluvia_mm": 0.0,
     "lluvia_max_intensidad": 0.0,
     "rad_solar_max": 0.0,
@@ -8185,6 +8185,6 @@
     "dir_dom": "S",
     "grados_calor": 0.0,
     "grados_frio": 0.6,
-    "registros": 41
+    "registros": 44
   }
 ]
