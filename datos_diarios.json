@@ -8225,12 +8225,12 @@
     "lluvia_max_intensidad": 1.2,
     "rad_solar_max": 1048.0,
     "et_mm": 3.97,
-    "viento_med": 5.4,
+    "viento_med": 5.3,
     "rafaga_max": 22.0,
     "hora_rafaga": "10:15",
     "dir_dom": "NE",
     "grados_calor": 0.0,
     "grados_frio": 5.3,
-    "registros": 224
+    "registros": 225
   }
 ]
