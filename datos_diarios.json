@@ -8212,12 +8212,12 @@
   },
   {
     "fecha": "2027-01-01",
-    "temp_media": 25.0,
+    "temp_media": 25.1,
     "temp_max": 31.9,
     "hora_max": "14:30",
     "temp_min": 19.6,
     "hora_min": "03:50",
-    "hum_media": 74.3,
+    "hum_media": 74.2,
     "hum_max": 94.0,
     "hum_min": 46.0,
     "presion_med": 957.8,
@@ -8230,7 +8230,7 @@
     "hora_rafaga": "10:15",
     "dir_dom": "NE",
     "grados_calor": 0.0,
-    "grados_frio": 5.1,
-    "registros": 218
+    "grados_frio": 5.2,
+    "registros": 221
   }
 ]
