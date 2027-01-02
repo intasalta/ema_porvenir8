@@ -8235,13 +8235,13 @@
   },
   {
     "fecha": "2027-01-02",
-    "temp_media": 24.6,
+    "temp_media": 24.5,
     "temp_max": 25.0,
     "hora_max": "00:10",
     "temp_min": 24.2,
     "hora_min": "00:45",
-    "hum_media": 79.5,
-    "hum_max": 81.0,
+    "hum_media": 80.0,
+    "hum_max": 83.0,
     "hum_min": 77.0,
     "presion_med": 958.3,
     "lluvia_mm": 0.0,
@@ -8253,7 +8253,7 @@
     "hora_rafaga": "00:05",
     "dir_dom": "SE",
     "grados_calor": 0.0,
-    "grados_frio": 0.2,
-    "registros": 11
+    "grados_frio": 0.3,
+    "registros": 14
   }
 ]
